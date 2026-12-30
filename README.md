@@ -3,7 +3,7 @@
 ### Instalation in Linux
 
 ```bash
-cmake -B build -G Ninja && cmake --build build && ./build/app
+sudo apt update && sudo apt install -y g++ cmake ninja-build libsqlite3-dev
 ```
 
 ### Build and run with Ninja
