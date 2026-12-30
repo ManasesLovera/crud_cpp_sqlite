@@ -1,0 +1,3 @@
+/home/mlovera/learn/cpp/crud/build/CMakeFiles/app.dir
+/home/mlovera/learn/cpp/crud/build/CMakeFiles/edit_cache.dir
+/home/mlovera/learn/cpp/crud/build/CMakeFiles/rebuild_cache.dir
